@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Fraunces", ui-serif, Georgia, serif;
+  --color-cream: #fdf8f0;
+  --color-paper: #fffdf9;
+  --color-line: #ebe3d6;
+  --color-ink: #1c1a17;
+  --color-muted: #7a7166;
+  --color-sage: #dfe9d6;
+  --color-sage-dark: #5d7a4c;
+  --color-butter: #f8ebc8;
+  --color-rose: #f8dede;
+  --color-berry: #b0485a;
+  --color-berry-dark: #8f3446;
+  --color-cocoa: #4a2c22;
+}
+
+html, body { background: var(--color-cream); color: var(--color-ink); }
+body { -webkit-tap-highlight-color: transparent; overscroll-behavior-y: none; }
+button { cursor: pointer; touch-action: manipulation; }
+
+@keyframes sheet-up { from { transform: translateY(100%); } to { transform: translateY(0); } }
+@keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes pop { 0% { transform: translate(-50%, 10px); opacity: 0; } 100% { transform: translate(-50%, 0); opacity: 1; } }
+.animate-sheet { animation: sheet-up .22s ease-out; }
+.animate-fade { animation: fade-in .18s ease-out; }
+.animate-pop { animation: pop .2s ease-out; }
